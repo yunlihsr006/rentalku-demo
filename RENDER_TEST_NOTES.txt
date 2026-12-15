@@ -1,0 +1,8 @@
+RENDER TEST DEPLOYMENT
+Root Directory: rentalku (if repository contains this folder)
+Build Command: pip install -r requirements.txt
+Start Command: gunicorn wsgi:app --bind 0.0.0.0:$PORT
+
+WARNING: This package uses SQLite in the application folder. Render Free web services have ephemeral storage.
+Database changes may be lost on restart, redeploy, or spin-down. Use only disposable test data; do not enter real customer,
+identity, booking, or payment data. Render Free Postgres expires after 30 days, so it is not a permanent free production database.

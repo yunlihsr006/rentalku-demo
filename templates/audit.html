@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block title %}Audit Aktivitas · RentalKu{% endblock %}{% block content %}
+<div class="heading"><div><p class="eyebrow">KEAMANAN & AKUNTABILITAS</p><h1>Audit aktivitas</h1><p class="muted">200 aktivitas terbaru yang tercatat oleh sistem.</p></div></div>
+<section class="card"><div class="table-wrap"><table><thead><tr><th>Waktu</th><th>Pengguna</th><th>Aksi</th><th>Objek</th><th>ID</th><th>Detail</th></tr></thead><tbody>{% for x in logs %}<tr><td>{{x.created_at}}</td><td>{{x.username or 'system'}}</td><td>{{x.action}}</td><td>{{x.entity}}</td><td>{{x.entity_id or '-'}}</td><td>{{x.detail}}</td></tr>{% else %}<tr><td colspan="6" class="empty">Belum ada aktivitas.</td></tr>{% endfor %}</tbody></table></div></section>{% endblock %}

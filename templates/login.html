@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Masuk · RentalKu{% endblock %}{% block content %}
+<section class="login card"><div class="logo">🚘</div><h1>Selamat datang</h1><p class="muted">Masuk ke sistem operasional rental mobil.</p>
+<form method="post"><input type="hidden" name="_csrf_token" value="{{ csrf_token() }}"><label>Username</label><input name="username" required autocomplete="username" placeholder="Masukkan username"><label>Password</label><input name="password" type="password" required autocomplete="current-password" placeholder="Masukkan password"><button class="primary wide">Masuk</button></form>
+<div class="demo"><b>Akun awal instalasi</b><br>Admin: admin / admin123<br><small>Segera buat akun admin baru dengan password kuat dan hapus/ganti akun demo sebelum digunakan operasional.</small></div></section>{% endblock %}

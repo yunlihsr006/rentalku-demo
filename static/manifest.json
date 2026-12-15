@@ -1,0 +1,9 @@
+{
+  "name": "RentalKu",
+  "short_name": "RentalKu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#101c32",
+  "description": "Aplikasi operasional rental mobil"
+}
